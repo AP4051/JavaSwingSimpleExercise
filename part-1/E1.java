@@ -17,3 +17,8 @@ public class ClickCounterApp extends JFrame implements ActionListener {
         setLayout(new BorderLayout());
         add(counterLabel, BorderLayout.CENTER);
         add(clickButton, BorderLayout.SOUTH);
+
+         setSize(300, 150);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setLocationRelativeTo(null);
+    }
