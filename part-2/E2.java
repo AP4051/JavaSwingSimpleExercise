@@ -29,3 +29,14 @@ public class GreetingFormApp extends JFrame implements ActionListener {
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
     }
+        
+          // Part 3: Event Handling
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        String name = nameField.getText().trim();
+        if (name.isEmpty()) {
+            messageLabel.setText("Please enter your name.");
+        } else {
+            messageLabel.setText("Hello, " + name + "!");
+        }
+    }
