@@ -29,3 +29,9 @@ public class ClickCounterApp extends JFrame implements ActionListener {
         count++; // Increment the counter
         counterLabel.setText("Clicks: " + count);
     }
+
+          // Part 4: Application Entry Point
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> new ClickCounterApp().setVisible(true));
+    }
+}
