@@ -15,7 +15,17 @@ public class GreetingFormApp extends JFrame implements ActionListener {
          greetButton = new JButton("Greet");
         messageLabel = new JLabel("Enter your name and press Greet.", SwingConstants.CENTER);
         greetButton.addActionListener(this);
+    
         JPanel inputPanel = new JPanel();
         inputPanel.add(new JLabel("Name:"));
         inputPanel.add(nameField);
         inputPanel.add(greetButton);
+
+         setLayout(new BorderLayout());
+        add(inputPanel, BorderLayout.NORTH);
+        add(messageLabel, BorderLayout.CENTER);
+       
+        setSize(400, 150);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setLocationRelativeTo(null);
+    }
