@@ -22,3 +22,10 @@ public class ClickCounterApp extends JFrame implements ActionListener {
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
     }
+
+          // Part 3: Event Handling
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        count++; // Increment the counter
+        counterLabel.setText("Clicks: " + count);
+    }
