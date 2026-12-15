@@ -7,3 +7,8 @@ public class GreetingFormApp extends JFrame implements ActionListener {
     private JTextField nameField;
     private JButton greetButton;
     private JLabel messageLabel;
+
+     // Part 2: Constructor Setup
+    public GreetingFormApp() {
+        setTitle("Greeting Form");
+        nameField = new JTextField(15);
