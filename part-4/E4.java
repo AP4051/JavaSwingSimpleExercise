@@ -45,4 +45,19 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
         txtPassword = new JPasswordField(20);
         panel.add(txtPassword, gbc);
        
+        // Row 3: Gender selection
+        gbc.gridx = 0; gbc.gridy = 3;
+        panel.add(new JLabel("Gender:"), gbc);
+        gbc.gridx = 1;
+        rbMale = new JRadioButton("Male");
+        rbFemale = new JRadioButton("Female");
+        ButtonGroup bg = new ButtonGroup();
+        bg.add(rbMale);
+        bg.add(rbFemale);
+        JPanel genderPanel = new JPanel(new FlowLayout(FlowLayout.LEFT, 5, 0));
+        genderPanel.add(rbMale);
+Java Swing Simple Exercises  -  Page 5
+        genderPanel.add(rbFemale);
+        panel.add(genderPanel, gbc);
        
+        
