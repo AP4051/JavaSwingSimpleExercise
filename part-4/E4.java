@@ -73,4 +73,11 @@ Java Swing Simple Exercises  -  Page 5
         interestPanel.add(cbCpp);
         panel.add(interestPanel, gbc);
      
-       
+        // Row 5: Submit button
+        gbc.gridx = 1; gbc.gridy = 5;
+        gbc.anchor = GridBagConstraints.CENTER;
+        btnSubmit = new JButton("Submit");
+        btnSubmit.addActionListener(this);
+        panel.add(btnSubmit, gbc);
+        add(panel);
+    }
