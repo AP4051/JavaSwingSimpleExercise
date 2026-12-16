@@ -38,4 +38,11 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
         txtEmail = new JTextField(20);
         panel.add(txtEmail, gbc);
        
-        
+        // Row 2: Password label & field
+        gbc.gridx = 0; gbc.gridy = 2;
+        panel.add(new JLabel("Password:"), gbc);
+        gbc.gridx = 1;
+        txtPassword = new JPasswordField(20);
+        panel.add(txtPassword, gbc);
+       
+       
