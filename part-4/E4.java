@@ -60,4 +60,17 @@ Java Swing Simple Exercises  -  Page 5
         genderPanel.add(rbFemale);
         panel.add(genderPanel, gbc);
        
-        
+        // Row 4: Interests selection
+        gbc.gridx = 0; gbc.gridy = 4;
+        panel.add(new JLabel("Interests:"), gbc);
+        gbc.gridx = 1;
+        cbJava = new JCheckBox("Java");
+        cbPython = new JCheckBox("Python");
+        cbCpp = new JCheckBox("C++");
+        JPanel interestPanel = new JPanel(new FlowLayout(FlowLayout.LEFT, 5, 0));
+        interestPanel.add(cbJava);
+        interestPanel.add(cbPython);
+        interestPanel.add(cbCpp);
+        panel.add(interestPanel, gbc);
+     
+       
