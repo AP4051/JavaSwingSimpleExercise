@@ -1,7 +1,7 @@
-import javax.swing.*;
 import java.awt.*;
 import java.awt.event.ActionEvent;
 import java.awt.event.ActionListener;
+import javax.swing.*;
 public class RegistrationFormApp extends JFrame implements ActionListener {
     // Part 1: Field Declarations
     private JTextField txtName;
@@ -56,7 +56,6 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
         bg.add(rbFemale);
         JPanel genderPanel = new JPanel(new FlowLayout(FlowLayout.LEFT, 5, 0));
         genderPanel.add(rbMale);
-Java Swing Simple Exercises  -  Page 5
         genderPanel.add(rbFemale);
         panel.add(genderPanel, gbc);
        
