@@ -100,3 +100,9 @@ Java Swing Simple Exercises  -  Page 5
                 "Registration Details",
                 JOptionPane.INFORMATION_MESSAGE);
     }
+
+          // Part 4: Application Entry Point
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> new RegistrationFormApp().setVisible(true));
+    }
+}
