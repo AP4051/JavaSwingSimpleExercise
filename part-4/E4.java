@@ -31,4 +31,11 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
         txtName = new JTextField(20);
         panel.add(txtName, gbc);
        
+        // Row 1: Email label & field
+        gbc.gridx = 0; gbc.gridy = 1;
+        panel.add(new JLabel("Email:"), gbc);
+        gbc.gridx = 1;
+        txtEmail = new JTextField(20);
+        panel.add(txtEmail, gbc);
        
+        
