@@ -29,6 +29,7 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
         gbc.insets = new Insets(5, 5, 5, 5);
         gbc.fill = GridBagConstraints.HORIZONTAL;
 
+        // Row 0: Name
         gbc.gridx = 0;
         gbc.gridy = 0;
         panel.add(new JLabel("Name:"), gbc);
@@ -37,6 +38,7 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
         txtName = new JTextField(20);
         panel.add(txtName, gbc);
 
+        // Row 1: Email
         gbc.gridx = 0;
         gbc.gridy = 1;
         panel.add(new JLabel("Email:"), gbc);
@@ -45,6 +47,7 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
         txtEmail = new JTextField(20);
         panel.add(txtEmail, gbc);
 
+        // Row 2: Password
         gbc.gridx = 0;
         gbc.gridy = 2;
         panel.add(new JLabel("Password:"), gbc);
@@ -53,6 +56,7 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
         txtPassword = new JPasswordField(20);
         panel.add(txtPassword, gbc);
 
+        // Row 3: Gender
         gbc.gridx = 0;
         gbc.gridy = 3;
         panel.add(new JLabel("Gender:"), gbc);
@@ -71,6 +75,7 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
 
         panel.add(genderPanel, gbc);
 
+        // Row 4: Interests
         gbc.gridx = 0;
         gbc.gridy = 4;
         panel.add(new JLabel("Interests:"), gbc);
@@ -87,6 +92,7 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
 
         panel.add(interestPanel, gbc);
 
+        // Row 5: Submit
         gbc.gridx = 1;
         gbc.gridy = 5;
         gbc.anchor = GridBagConstraints.CENTER;
@@ -101,6 +107,27 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
 
     @Override
     public void actionPerformed(ActionEvent e) {
+
+        String name = txtName.getText();
+        String email = txtEmail.getText();
+
+        String gender = rbMale.isSelected() ? "Male" :
+                        rbFemale.isSelected() ? "Female" :
+                        "Unspecified";
+
+        String interests = "";
+
+        if (cbJava.isSelected()) interests += "Java ";
+        if (cbPython.isSelected()) interests += "Python ";
+        if (cbCpp.isSelected()) interests += "C++ ";
+
+        JOptionPane.showMessageDialog(this,
+            "Name: " + name + "\n" +
+            "Email: " + email + "\n" +
+            "Gender: " + gender + "\n" +
+            "Interests: " + interests,
+            "Registration Details",
+            JOptionPane.INFORMATION_MESSAGE);
     }
 
     public static void main(String[] args) {
