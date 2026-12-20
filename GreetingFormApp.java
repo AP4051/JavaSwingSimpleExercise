@@ -19,6 +19,8 @@ public class GreetingFormApp extends JFrame implements ActionListener {
             SwingConstants.CENTER
         );
 
+        greetButton.addActionListener(this);
+
         JPanel inputPanel = new JPanel();
         inputPanel.add(new JLabel("Name:"));
         inputPanel.add(nameField);
@@ -28,5 +30,20 @@ public class GreetingFormApp extends JFrame implements ActionListener {
 
         add(inputPanel, BorderLayout.NORTH);
         add(messageLabel, BorderLayout.CENTER);
+
+        setSize(400, 180);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setLocationRelativeTo(null);
+    }
+
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        String name = nameField.getText().trim();
+
+        if (name.isEmpty()) {
+            messageLabel.setText("Please enter a name.");
+        } else {
+            messageLabel.setText("Hello, " + name + "!");
+        }
     }
 }
