@@ -28,8 +28,7 @@ public class ClickCounterApp extends JFrame implements ActionListener {
     }
 
     public static void main(String[] args) {
-        ClickCounterApp app = new ClickCounterApp();
-        app.setVisible(true);
+        SwingUtilities.invokeLater(() -> new ClickCounterApp().setVisible(true));
     }
 
 }
