@@ -19,6 +19,14 @@ public class ThemeColorSelectorApp extends JFrame implements ActionListener {
         greenButton = new JButton("Green");
         blueButton = new JButton("Blue");
 
+        redButton.setActionCommand("RED");
+        greenButton.setActionCommand("GREEN");
+        blueButton.setActionCommand("BLUE");
+
+        redButton.addActionListener(this);
+        greenButton.addActionListener(this);
+        blueButton.addActionListener(this);
+
         JPanel buttonPanel = new JPanel();
         buttonPanel.add(redButton);
         buttonPanel.add(greenButton);
@@ -28,5 +36,9 @@ public class ThemeColorSelectorApp extends JFrame implements ActionListener {
 
         add(buttonPanel, BorderLayout.NORTH);
         add(mainPanel, BorderLayout.CENTER);
+
+        setSize(400, 250);
+        setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+        setLocationRelativeTo(null);
     }
 }
