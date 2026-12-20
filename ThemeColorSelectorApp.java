@@ -41,4 +41,27 @@ public class ThemeColorSelectorApp extends JFrame implements ActionListener {
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
     }
+
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        switch (e.getActionCommand()) {
+            case "RED":
+                mainPanel.setBackground(Color.RED);
+                break;
+
+            case "GREEN":
+                mainPanel.setBackground(Color.GREEN);
+                break;
+
+            case "BLUE":
+                mainPanel.setBackground(Color.BLUE);
+                break;
+        }
+    }
+
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> {
+            new ThemeColorSelectorApp().setVisible(true);
+        });
+    }
 }
