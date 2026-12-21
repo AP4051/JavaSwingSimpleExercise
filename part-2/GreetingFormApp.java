@@ -35,4 +35,15 @@ public class GreetingFormApp extends JFrame implements ActionListener {
             messageLabel.setText("Hello, " + name + "!");
         }
     }
+
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> {
+            GreetingFormApp app = new GreetingFormApp();
+            app.setSize(500, 300);
+            app.setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+            app.setLocationRelativeTo(null);
+            app.setVisible(true);
+        });
+    }
+
 }
