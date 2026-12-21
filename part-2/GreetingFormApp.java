@@ -24,6 +24,5 @@ public class GreetingFormApp extends JFrame implements ActionListener {
         add(inputPanel, BorderLayout.NORTH);
         add(messageLabel, BorderLayout.CENTER);
     }
-
-
+    
 }
