@@ -24,5 +24,15 @@ public class GreetingFormApp extends JFrame implements ActionListener {
         add(inputPanel, BorderLayout.NORTH);
         add(messageLabel, BorderLayout.CENTER);
     }
-    
+
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        String name = nameField.getText().trim();
+
+        if (name.isEmpty()) {
+            messageLabel.setText("Please enter your name.");
+        } else {
+            messageLabel.setText("Hello, " + name + "!");
+        }
+    }
 }
