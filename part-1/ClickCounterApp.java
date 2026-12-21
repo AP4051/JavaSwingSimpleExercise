@@ -9,7 +9,7 @@ public class ClickCounterApp extends JFrame implements ActionListener {
 
     public ClickCounterApp() {
         setTitle("Click Counter");
-        counterLabel = new JLabel("Clicks: 0", SwingConstants.CENTER);
+        countLabel = new JLabel("Clicks: 0", SwingConstants.CENTER);
         clickButton = new JButton("Click Me");
         clickButton.addActionListener(this);
 
