@@ -43,4 +43,9 @@ public class ThemeColorSelectorApp extends JFrame implements ActionListener {
             case "BLUE":  mainPanel.setBackground(Color.BLUE);  break;
         }
     }
+
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> new ThemeColorSelectorApp().setVisible(true));
+    }
+    
 }
