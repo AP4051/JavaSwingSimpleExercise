@@ -70,4 +70,22 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
 
         add(panel);
     }
+
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        String name = txtName.getText();
+        String email = txtEmail.getText();
+        String gender = rbMale.isSelected() ? "Male" : rbFemale.isSelected() ? "Female" : "Unspecified";
+        String interests = "";
+        if (cbJava.isSelected()) interests += "Java ";
+        if (cbPython.isSelected()) interests += "Python ";
+        if (cbCpp.isSelected()) interests += "C++ ";
+
+        JOptionPane.showMessageDialog(this,
+                "Name: " + name + "\n" +
+                        "Email: " + email + "\n" +
+                        "Gender: " + gender + "\n" +
+                        "Interests: " + interests,
+                "Registration Details", JOptionPane.INFORMATION_MESSAGE);
+    }
 }
