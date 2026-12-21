@@ -33,6 +33,9 @@ public class ThemeColorSelectorApp extends JFrame implements ActionListener {
         setLayout(new BorderLayout());
         add(buttonPanel, BorderLayout.NORTH);
         add(mainPanel, BorderLayout.CENTER);
+
+        setSize(500, 300);
+        setLocationRelativeTo(null);
     }
 
     @Override
@@ -47,5 +50,5 @@ public class ThemeColorSelectorApp extends JFrame implements ActionListener {
     public static void main(String[] args) {
         SwingUtilities.invokeLater(() -> new ThemeColorSelectorApp().setVisible(true));
     }
-    
+
 }
