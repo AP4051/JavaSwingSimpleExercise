@@ -1,5 +1,6 @@
 import javax.swing.*;
 import java.awt.event.*;
+import java.awt.*;
 
 public class ClickCounterApp extends JFrame implements ActionListener {
 
@@ -14,8 +15,14 @@ public class ClickCounterApp extends JFrame implements ActionListener {
         clickButton.addActionListener(this);
 
         setLayout(new BorderLayout());
-        add(counterLabel, BorderLayout.CENTER);
+        add(countLabel, BorderLayout.CENTER);
         add(clickButton, BorderLayout.SOUTH);
+    }
+
+    @Override
+    public void actionPerformed(ActionEvent e) {
+        count++;  // Increment the click counter
+        countLabel.setText("Clicks: " + count);
     }
 
 }
