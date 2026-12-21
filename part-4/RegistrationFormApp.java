@@ -88,4 +88,8 @@ public class RegistrationFormApp extends JFrame implements ActionListener {
                         "Interests: " + interests,
                 "Registration Details", JOptionPane.INFORMATION_MESSAGE);
     }
+
+    public static void main(String[] args) {
+        SwingUtilities.invokeLater(() -> new RegistrationFormApp().setVisible(true));
+    }
 }
